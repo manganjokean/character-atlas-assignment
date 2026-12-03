@@ -6,7 +6,7 @@ Web technologies assignment: Bootstrap 5 + Vue 3, with Katakuri (One Piece), Aiz
 
 - Website: https://manganjokean.github.io/character-atlas-assignment/
 - Source: https://github.com/manganjokean/character-atlas-assignment
-- Original standalone page: https://manganjokean.github.io/character-atlas-assignment/original-page/
+- Original standalone page: https://manganjokean.github.io/character-atlas-assignment/original-page/index.html
 
 The GitHub Actions workflow runs the tests, builds the Vue application, and deploys `dist` to GitHub Pages on pushes to main. The original standalone pages are also included in that output.
 
