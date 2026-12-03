@@ -2,6 +2,14 @@
 
 Web technologies assignment: Bootstrap 5 + Vue 3, with Katakuri (One Piece), Aizen (Bleach), and Toji (Jujutsu Kaisen), as selected by John Manganelli.
 
+## Public website and repository
+
+- Website: https://manganjokean.github.io/character-atlas-assignment/
+- Source: https://github.com/manganjokean/character-atlas-assignment
+- Original standalone page: https://manganjokean.github.io/character-atlas-assignment/original-page/
+
+The GitHub Actions workflow runs the tests, builds the Vue application, and deploys `dist` to GitHub Pages on pushes to main. The original standalone pages are also included in that output.
+
 ## Run and build
 
 Requires Node.js 22.12+ (Node 24 LTS recommended).
