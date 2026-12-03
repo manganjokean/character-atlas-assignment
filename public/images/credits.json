@@ -1,0 +1,29 @@
+[
+  {
+    "name": "katakuri",
+    "mal_id": 150775,
+    "profile": "https://myanimelist.net/character/150775/Katakuri_Charlotte",
+    "image_source": "https://cdn.myanimelist.net/images/characters/8/342776.jpg",
+    "local": "outputs\\anime-framework-assignment\\public\\images\\katakuri.jpg",
+    "title": "Katakuri Charlotte (One Piece) - MyAnimeList.net",
+    "bytes": 50723
+  },
+  {
+    "name": "aizen",
+    "mal_id": 1086,
+    "profile": "https://myanimelist.net/character/1086/Sousuke_Aizen",
+    "image_source": "https://cdn.myanimelist.net/images/characters/16/73909.jpg",
+    "local": "outputs\\anime-framework-assignment\\public\\images\\aizen.jpg",
+    "title": "Sousuke Aizen (Bleach) - MyAnimeList.net",
+    "bytes": 33119
+  },
+  {
+    "name": "toji",
+    "mal_id": 175543,
+    "profile": "https://myanimelist.net/character/175543/Touji_Fushiguro",
+    "image_source": "https://cdn.myanimelist.net/images/characters/2/517123.jpg",
+    "local": "outputs\\anime-framework-assignment\\public\\images\\toji.jpg",
+    "title": "Touji Fushiguro (Jujutsu Kaisen 2nd Season) - MyAnimeList.net",
+    "bytes": 63935
+  }
+]
